@@ -2,6 +2,8 @@
 
 ![Pixel-UI, Alliance side](.github/images/alliance.jpg)
 
+**[How to install](#install)** · **[Comment installer (français)](#installation-français)**
+
 A complete interface for World of Warcraft: Forever (client 1.60.1), in the colors of your faction. Action bars, unit frames, party and raid, cast bars, minimap, bags, chat, enemy bars and the game's windows, in English and French. Type `/pui` in game.
 
 Made to match [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forever). Neither needs the other.
@@ -39,7 +41,43 @@ It adapts to 1080p, 1440p, 4K and ultrawide screens. I play in 1440p; the other 
 
 ## Install
 
-Download `PixelUI-X.zip` from the [Releases](../../releases) page, extract the `PixelUI` folder into `World of Warcraft/_forever_/Interface/AddOns`, and restart the game. It will be on CurseForge too, once the page is approved there.
+1. Close the game.
+2. Go to the [Releases](../../releases) page and download `PixelUI-X.zip`, under "Assets". Not "Source code": GitHub adds that one by itself, and the addon isn't in it.
+3. Extract the zip into `World of Warcraft/_forever_/Interface/AddOns`. Create the `Interface` and `AddOns` folders if they don't exist yet.
+4. You should now see a `PixelUI` folder in `AddOns`.
+5. Start the game. On the character screen, open "AddOns" and check that Pixel-UI Forever is ticked.
+6. In game, type `/pui`.
+
+**To update:** close the game, delete the old `PixelUI` folder, then do the same with the new zip. Your settings are stored elsewhere, so you keep them.
+
+**Nothing shows up?** The most common cause is one folder too many, like `AddOns/PixelUI-X/PixelUI`. PixelUI has to sit directly inside `AddOns`.
+
+If you already use another full interface addon, turn it off first: two of them would fight over the same bars.
+
+Want the matching toolbox too? [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forever) installs the same way. Each one works without the other.
+
+CurseForge will be the easy way once the page is approved there. It isn't yet.
+
+## Installation (français)
+
+1. Ferme le jeu.
+2. Va sur la page [Releases](../../releases) et télécharge `PixelUI-X.zip`, sous « Assets ». Pas « Source code » : GitHub l'ajoute tout seul, et l'addon n'est pas dedans.
+3. Décompresse le zip dans `World of Warcraft/_forever_/Interface/AddOns`. Crée les dossiers `Interface` et `AddOns` s'ils n'existent pas encore.
+4. Tu dois voir un dossier `PixelUI` dans `AddOns`.
+5. Lance le jeu. Sur l'écran des personnages, ouvre « AddOns » et vérifie que Pixel-UI Forever est coché.
+6. En jeu, tape `/pui`.
+
+**Pour mettre à jour :** ferme le jeu, supprime l'ancien dossier `PixelUI`, puis fais pareil avec le nouveau zip. Tes réglages sont rangés ailleurs, tu les gardes.
+
+**Rien ne s'affiche ?** Le plus souvent, il y a un dossier de trop, comme `AddOns/PixelUI-X/PixelUI`. PixelUI doit être directement dans `AddOns`.
+
+Si tu utilises déjà un autre addon d'interface complète, désactive-le d'abord : les deux se disputeraient les mêmes barres.
+
+Tu veux aussi la boîte à outils assortie ? [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forever) s'installe de la même façon. Chacun marche sans l'autre.
+
+CurseForge sera le plus simple une fois la page validée là-bas. Ce n'est pas encore le cas.
+
+## Beta
 
 This is a beta. I have played with it solo, in combat, on both sides. The party and raid frames have only been tried with the preview so far, not in a real dungeon: if you group up, tell me how it went.
 
