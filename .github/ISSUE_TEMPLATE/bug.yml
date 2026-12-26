@@ -1,0 +1,37 @@
+name: Bug report / Signaler un bug
+description: Something is wrong with Pixel-UI Forever (English or French)
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / Que s'est-il passé ?
+      description: What you were doing, and what you expected instead. A screenshot helps a lot.
+    validations:
+      required: true
+  - type: input
+    id: screen
+    attributes:
+      label: Screen size / Taille d'écran
+      placeholder: 1920x1080
+    validations:
+      required: true
+  - type: input
+    id: who
+    attributes:
+      label: Faction, class, level, game language
+      placeholder: Alliance, mage, 14, English
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Pixel-UI version (top of the /pui window)
+      placeholder: 0.21.0
+    validations:
+      required: true
+  - type: textarea
+    id: others
+    attributes:
+      label: Error text and other interface addons / Texte de l'erreur et autres addons d'interface
+      render: text
