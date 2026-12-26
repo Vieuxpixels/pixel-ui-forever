@@ -2,7 +2,9 @@
 
 ![Pixel-UI, Alliance side](.github/images/alliance.jpg)
 
-**[How to install](#install)** · **[Comment installer (français)](#installation-français)**
+**[How to install](#install)** · **[Chat commands](#chat-commands)**
+
+**[Comment installer](#installation-français)** · **[Commandes du chat](#commandes-du-chat-français)**
 
 A complete interface for World of Warcraft: Forever (client 1.60.1), in the colors of your faction. Action bars, unit frames, party and raid, cast bars, minimap, bags, chat, enemy bars and the game's windows, in English and French. Type `/pui` in game.
 
@@ -58,6 +60,16 @@ Want the matching toolbox too? [Pixel-Hub Forever](https://github.com/Vieuxpixel
 
 CurseForge will be the easy way once the page is approved there. It isn't yet.
 
+## Chat commands
+
+Type these in the chat.
+
+| Command | What it does |
+| --- | --- |
+| `/pui` | Open or close the settings |
+| `/pui 90` | Size of the whole interface, from 60 to 150 % |
+| `/pui test` | Preview the party and raid frames without a group |
+
 ## Installation (français)
 
 1. Ferme le jeu.
@@ -76,6 +88,16 @@ Si tu utilises déjà un autre addon d'interface complète, désactive-le d'abor
 Tu veux aussi la boîte à outils assortie ? [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forever) s'installe de la même façon. Chacun marche sans l'autre.
 
 CurseForge sera le plus simple une fois la page validée là-bas. Ce n'est pas encore le cas.
+
+## Commandes du chat (français)
+
+À taper dans le chat.
+
+| Commande | À quoi ça sert |
+| --- | --- |
+| `/pui` | Ouvrir ou fermer les réglages |
+| `/pui 90` | Taille de toute l'interface, de 60 à 150 % |
+| `/pui test` | Aperçu des cadres de groupe et de raid, sans être en groupe |
 
 ## Beta
 
