@@ -75,7 +75,7 @@ Type these in the chat.
 
 ## Beta
 
-This is a beta. I have played with it solo, in combat, on both sides. That includes the roles and the chat, new in 0.26. The party, raid and healing frames have not been in a real dungeon yet: if you group up, tell me how it went.
+This is a beta. I have played with it solo, in combat, on both sides. The roles and the chat, new in 0.26, have only been played solo. The party, raid and healing frames have not been in a real dungeon yet: if you group up, tell me how it went.
 
 ## Something is broken
 
@@ -140,7 +140,7 @@ CurseForge sera le plus simple une fois la page validée là-bas. Ce n'est pas e
 
 ## Bêta
 
-C'est une bêta. J'y ai joué en solo, en combat, dans les deux camps, y compris avec les rôles et la discussion, nouveaux dans la 0.26. Les cadres de groupe, de raid et de soin n'ont pas encore vu de vrai donjon : si tu joues en groupe, dis-moi comment ça s'est passé.
+C'est une bêta. J'y ai joué en solo, en combat, dans les deux camps. Les rôles et la discussion, nouveaux dans la 0.26, n'ont été essayés qu'en solo. Les cadres de groupe, de raid et de soin n'ont pas encore vu de vrai donjon : si tu joues en groupe, dis-moi comment ça s'est passé.
 
 ## Quelque chose ne marche pas
 
