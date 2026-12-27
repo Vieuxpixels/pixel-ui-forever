@@ -40,6 +40,7 @@ My game runs in French, so the screenshots do too: the addon is in English on an
 - Turn off any part you don't want
 - Pick a role, Damage, Tank or Healing, each with its own layout: damage and healing meters, cooldowns, aggro colors and threat table, compact healing group and healing keys. "None" is the default
 - Read a tidier chat, with tabs for whispers, group, guild, channels, group ads and loot
+- See what you forgot before a fight and click to fix it, follow your weapon swings, spot the casts you can't interrupt, keep an eye on a focus target. Healers see when their mana starts coming back. Each of these has its own checkbox
 
 It adapts to 1080p, 1440p, 4K and ultrawide screens. I play in 1440p; the other sizes are only checked outside the game for now.
 
@@ -75,7 +76,7 @@ Type these in the chat.
 
 ## Beta
 
-This is a beta. I have played with it solo, in combat, on both sides. The roles and the chat, new in 0.26, have only been played solo. The party, raid and healing frames have not been in a real dungeon yet: if you group up, tell me how it went.
+This is a beta. I have played with it solo, in combat, on both sides. The roles, the chat and the combat helpers have only been played solo. The party, raid, boss and healing frames have not been in a real dungeon yet: if you group up, tell me how it went.
 
 ## Something is broken
 
@@ -105,6 +106,7 @@ Faite pour aller avec [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-h
 - Couper ce dont tu ne veux pas
 - Choisir un rôle, Dégâts, Tank ou Soins, chacun avec sa disposition : compteurs de dégâts et de soins, recharges, couleurs d'aggro et tableau de menace, groupe de soin compact et touches de soin. « Aucun » par défaut
 - Lire une discussion mieux rangée, avec des onglets pour les murmures, le groupe, la guilde, les canaux, les annonces de groupe et le butin
+- Voir ce que tu as oublié avant un combat et cliquer pour le lancer, suivre tes coups d'arme, repérer les sorts impossibles à couper, surveiller un focus. Les soigneurs voient quand leur mana remonte. Chaque aide a sa case à cocher
 
 Elle s'adapte au 1080p, au 1440p, à la 4K et aux écrans larges. Je joue en 1440p ; les autres tailles ne sont vérifiées qu'en dehors du jeu pour l'instant.
 
@@ -140,7 +142,7 @@ CurseForge sera le plus simple une fois la page validée là-bas. Ce n'est pas e
 
 ## Bêta
 
-C'est une bêta. J'y ai joué en solo, en combat, dans les deux camps. Les rôles et la discussion, nouveaux dans la 0.26, n'ont été essayés qu'en solo. Les cadres de groupe, de raid et de soin n'ont pas encore vu de vrai donjon : si tu joues en groupe, dis-moi comment ça s'est passé.
+C'est une bêta. J'y ai joué en solo, en combat, dans les deux camps. Les rôles, la discussion et les aides de combat n'ont été essayés qu'en solo. Les cadres de groupe, de raid, de boss et de soin n'ont pas encore vu de vrai donjon : si tu joues en groupe, dis-moi comment ça s'est passé.
 
 ## Quelque chose ne marche pas
 
