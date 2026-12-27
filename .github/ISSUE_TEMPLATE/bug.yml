@@ -27,7 +27,7 @@ body:
     id: version
     attributes:
       label: Pixel-UI version, top of the /pui window / Version, en haut de la fenêtre /pui
-      placeholder: 0.26.1
+      placeholder: 0.27.5
     validations:
       required: true
   - type: textarea

@@ -10,6 +10,17 @@ A complete interface for World of Warcraft: Forever (client 1.60.1), in the colo
 
 Made to match [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forever). Neither needs the other.
 
+## New in 0.27.5
+
+- **A guided setup** the first time you log in: look, size, role, screen, fight and chat, with a small live preview of your screen. Already using Pixel-UI? Nothing changes, and `/pui setup` opens it
+- **Share your interface with a code**, on the "Sharing" page. A code you receive is checked and described before it is applied, and one button brings your own settings back. It holds no name, no watched words, no replies and no spells
+- **Chat**: search your messages, and pick from quick replies you can edit
+- **Shamans**: the time left on each totem, under the totem bar, with a red outline for the last 10 seconds
+
+![New in 0.27.5, Horde side](.github/images/horde-new.jpg)
+
+![New in 0.27.5, Alliance side](.github/images/alliance-new.jpg)
+
 ## Alliance
 
 ![In game, Alliance side](.github/images/alliance-screen.jpg)
@@ -32,7 +43,7 @@ Made to match [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forev
 
 ![Helpers for the fight, Horde side](.github/images/horde-helpers.jpg)
 
-My game runs in French, so the screenshots do too: the addon is in English on an English client. The party and raid frames are the built-in preview, filled with my own character. The pictures marked "Simulated" are drawn over a real screenshot, because I had no capture of that moment yet.
+My game runs in French, so the screenshots do too: the addon is in English on an English client. The party and raid frames are the built-in preview, filled with my own character. The pictures marked "Simulated" are drawn over a real screenshot, because I had no capture of that moment yet. The settings pictures are from 0.27.3: the "Sharing" page came after.
 
 ## What you can do with it
 
@@ -43,8 +54,9 @@ My game runs in French, so the screenshots do too: the addon is in English on an
 - Keep one setup for the whole account, or one per character
 - Turn off any part you don't want
 - Pick a role, Damage, Tank or Healing, each with its own layout: damage and healing meters, cooldowns, aggro colors and threat table, compact healing group and healing keys. "None" is the default
-- Read a tidier chat, with tabs for whispers, group, guild, channels, group ads and loot
-- See what you forgot before a fight and click to fix it, follow your weapon swings, spot the casts you can't interrupt, keep an eye on a focus target. Healers see when their mana starts coming back. Each of these has its own checkbox
+- Read a tidier chat, with tabs for whispers, group, guild, channels, group ads and loot, a search and quick replies
+- Send your whole setup to a friend as a code
+- See what you forgot before a fight and click to fix it, follow your weapon swings, spot the casts you can't interrupt, keep an eye on a focus target, see how long your totems have left. Healers see when their mana starts coming back. Each of these has its own checkbox
 
 It adapts to 1080p, 1440p, 4K and ultrawide screens. I play in 1440p; the other sizes are only checked outside the game for now.
 
@@ -74,13 +86,15 @@ Type these in the chat.
 | Command | What it does |
 | --- | --- |
 | `/pui` | Open or close the settings |
+| `/pui setup` | Run the guided setup again |
+| `/pui share` | Your code, and the place to paste one |
 | `/pui 90` | Size of the whole interface, from 60 to 150 % |
 | `/pui test` | Preview the party and raid frames without a group |
 | `/pui check` | Compare the meters' totals with the sum of their spells |
 
 ## What I have tested
 
-I have played with it solo, in combat, on both sides. The roles, the chat and the combat helpers have only been played solo. The party, raid, boss and healing frames have not been in a real dungeon yet: if you group up, tell me how it went.
+I have played with it solo, in combat, on both sides. The roles, the chat and the combat helpers have only been played solo. New in 0.27.5: I have used the guided setup, the search, the quick replies and the totem timers in game, but the totem timers not in a fight yet, and pasting a code is only checked outside the game. The party, raid, boss and healing frames have not been in a real dungeon yet: if you group up, tell me how it went.
 
 ## Something is broken
 
@@ -100,6 +114,17 @@ Une interface complète pour World of Warcraft: Forever (client 1.60.1), aux cou
 
 Faite pour aller avec [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forever). Chacun marche sans l'autre. Les images des deux camps sont plus haut ; le groupe et le raid y sont l'aperçu intégré, rempli avec mon propre personnage.
 
+## Nouveau dans la 0.27.5
+
+- **Un assistant** au premier lancement : apparence, taille, rôle, écran, combat et discussion, avec un petit aperçu de ton écran en direct. Tu as déjà Pixel-UI ? Rien ne change, et `/pui assistant` l'ouvre
+- **Partage ton interface par un code**, page « Partage ». Un code reçu est contrôlé et décrit avant d'être appliqué, et un bouton rend tes réglages d'avant. Il ne contient ni nom, ni mots surveillés, ni réponses, ni sorts
+- **Discussion** : cherche dans tes messages, et choisis parmi des réponses toutes prêtes que tu peux modifier
+- **Chamans** : le temps qui reste à chaque totem, sous la barre de totems, avec un contour rouge les 10 dernières secondes
+
+![Nouveau dans la 0.27.5, côté Horde](.github/images/horde-new-fr.jpg)
+
+![Nouveau dans la 0.27.5, côté Alliance](.github/images/alliance-new-fr.jpg)
+
 ## Ce que tu peux faire avec
 
 - Placer chaque élément où tu veux. Ils s'aimantent entre eux, et un élément posé contre un autre le suit
@@ -109,8 +134,9 @@ Faite pour aller avec [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-h
 - Garder un réglage pour tout le compte, ou un par personnage
 - Couper ce dont tu ne veux pas
 - Choisir un rôle, Dégâts, Tank ou Soins, chacun avec sa disposition : compteurs de dégâts et de soins, recharges, couleurs d'aggro et tableau de menace, groupe de soin compact et touches de soin. « Aucun » par défaut
-- Lire une discussion mieux rangée, avec des onglets pour les murmures, le groupe, la guilde, les canaux, les annonces de groupe et le butin
-- Voir ce que tu as oublié avant un combat et cliquer pour le lancer, suivre tes coups d'arme, repérer les sorts impossibles à couper, surveiller un focus. Les soigneurs voient quand leur mana remonte. Chaque aide a sa case à cocher
+- Lire une discussion mieux rangée, avec des onglets pour les murmures, le groupe, la guilde, les canaux, les annonces de groupe et le butin, une recherche et des réponses toutes prêtes
+- Envoyer tous tes réglages à un ami, sous forme de code
+- Voir ce que tu as oublié avant un combat et cliquer pour le lancer, suivre tes coups d'arme, repérer les sorts impossibles à couper, surveiller un focus, savoir combien de temps il reste à tes totems. Les soigneurs voient quand leur mana remonte. Chaque aide a sa case à cocher
 
 ![Les aides de combat, côté Alliance](.github/images/alliance-helpers-fr.jpg)
 
@@ -146,13 +172,15 @@ CurseForge sera le plus simple une fois la page validée là-bas. Ce n'est pas e
 | Commande | À quoi ça sert |
 | --- | --- |
 | `/pui` | Ouvrir ou fermer les réglages |
+| `/pui assistant` | Relancer l'assistant |
+| `/pui partage` | Ton code, et la case pour en coller un |
 | `/pui 90` | Taille de toute l'interface, de 60 à 150 % |
 | `/pui test` | Aperçu des cadres de groupe et de raid, sans être en groupe |
 | `/pui verif` | Comparer les totaux des compteurs à la somme de leurs sorts |
 
 ## Ce que j'ai essayé
 
-J'y ai joué en solo, en combat, dans les deux camps. Les rôles, la discussion et les aides de combat n'ont été essayés qu'en solo. Les cadres de groupe, de raid, de boss et de soin n'ont pas encore vu de vrai donjon : si tu joues en groupe, dis-moi comment ça s'est passé.
+J'y ai joué en solo, en combat, dans les deux camps. Les rôles, la discussion et les aides de combat n'ont été essayés qu'en solo. Dans la 0.27.5, l'assistant, la recherche, les réponses toutes prêtes et la durée des totems ont été essayés en jeu, mais pas encore les totems en plein combat ; coller un code n'est vérifié qu'en dehors du jeu. Les cadres de groupe, de raid, de boss et de soin n'ont pas encore vu de vrai donjon : si tu joues en groupe, dis-moi comment ça s'est passé.
 
 ## Quelque chose ne marche pas
 
