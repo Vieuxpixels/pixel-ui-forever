@@ -2,9 +2,9 @@
 
 ![Pixel-UI, Alliance side](.github/images/alliance.jpg)
 
-**[How to install](#install)** · **[Chat commands](#chat-commands)**
+**English**: [What you can do](#what-you-can-do-with-it) · [Install](#install) · [Chat commands](#chat-commands) · [Report a bug](#something-is-broken)
 
-**[Comment installer](#installation-français)** · **[Commandes du chat](#commandes-du-chat-français)**
+**[Lire en français](#pixel-ui-forever-en-français)** : [Ce que tu peux faire](#ce-que-tu-peux-faire-avec) · [Installation](#installation) · [Commandes du chat](#commandes-du-chat) · [Signaler un bug](#quelque-chose-ne-marche-pas)
 
 A complete interface for World of Warcraft: Forever (client 1.60.1), in the colors of your faction. Action bars, unit frames, party and raid, cast bars, minimap, bags, chat, enemy bars and the game's windows, in English and French. Type `/pui` in game.
 
@@ -38,6 +38,8 @@ My game runs in French, so the screenshots do too: the addon is in English on an
 - Put the minimap top right or bottom right, the rest makes room for it
 - Keep one setup for the whole account, or one per character
 - Turn off any part you don't want
+- Pick a role, Damage, Tank or Healing, each with its own layout: damage and healing meters, cooldowns, aggro colors and threat table, compact healing group and healing keys. "None" is the default
+- Read a tidier chat, with tabs for whispers, group, guild, channels, group ads and loot
 
 It adapts to 1080p, 1440p, 4K and ultrawide screens. I play in 1440p; the other sizes are only checked outside the game for now.
 
@@ -69,8 +71,44 @@ Type these in the chat.
 | `/pui` | Open or close the settings |
 | `/pui 90` | Size of the whole interface, from 60 to 150 % |
 | `/pui test` | Preview the party and raid frames without a group |
+| `/pui check` | Compare the meters' totals with the sum of their spells |
 
-## Installation (français)
+## Beta
+
+This is a beta. I have played with it solo, in combat, on both sides. That includes the roles and the chat, new in 0.26. The party, raid and healing frames have not been in a real dungeon yet: if you group up, tell me how it went.
+
+## Something is broken
+
+Open an [issue](../../issues/new/choose), in English or French. Your class, your screen size and a screenshot help a lot.
+
+## Licence
+
+Copyright (c) 2026 Vieuxpixels, all rights reserved. Pixel-UI Forever is free: use it, read its code, change your own copy, show it in your videos. Please don't republish it, modified or not, and don't reuse its code or drawings in another addon without asking me first. The full text is in [LICENSE](LICENSE).
+
+The font is Montserrat, under the SIL Open Font License. Unofficial fan project, not affiliated with Blizzard Entertainment. World of Warcraft and its images belong to Blizzard Entertainment.
+
+---
+
+# Pixel-UI Forever en français
+
+Une interface complète pour World of Warcraft: Forever (client 1.60.1), aux couleurs de ta faction. Barres d'action, portraits, groupe et raid, barres d'incantation, minicarte, sacs, discussion, barres des ennemis et fenêtres du jeu, en français et en anglais. En jeu, tape `/pui`.
+
+Faite pour aller avec [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forever). Chacun marche sans l'autre. Les images des deux camps sont plus haut ; le groupe et le raid y sont l'aperçu intégré, rempli avec mon propre personnage.
+
+## Ce que tu peux faire avec
+
+- Placer chaque élément où tu veux. Ils s'aimantent entre eux, et un élément posé contre un autre le suit
+- Changer la taille d'un élément à la molette, ou de tout d'un coup avec `/pui 90`
+- Cacher les barres jusqu'au survol, cacher les cases vides, les raccourcis ou les noms de macros
+- Mettre la minicarte en haut ou en bas à droite, le reste lui fait de la place
+- Garder un réglage pour tout le compte, ou un par personnage
+- Couper ce dont tu ne veux pas
+- Choisir un rôle, Dégâts, Tank ou Soins, chacun avec sa disposition : compteurs de dégâts et de soins, recharges, couleurs d'aggro et tableau de menace, groupe de soin compact et touches de soin. « Aucun » par défaut
+- Lire une discussion mieux rangée, avec des onglets pour les murmures, le groupe, la guilde, les canaux, les annonces de groupe et le butin
+
+Elle s'adapte au 1080p, au 1440p, à la 4K et aux écrans larges. Je joue en 1440p ; les autres tailles ne sont vérifiées qu'en dehors du jeu pour l'instant.
+
+## Installation
 
 1. Ferme le jeu.
 2. Va sur la page [Releases](../../releases) et télécharge `PixelUI-X.zip`, sous « Assets ». Pas « Source code » : GitHub l'ajoute tout seul, et l'addon n'est pas dedans.
@@ -89,7 +127,7 @@ Tu veux aussi la boîte à outils assortie ? [Pixel-Hub Forever](https://github.
 
 CurseForge sera le plus simple une fois la page validée là-bas. Ce n'est pas encore le cas.
 
-## Commandes du chat (français)
+## Commandes du chat
 
 À taper dans le chat.
 
@@ -98,17 +136,18 @@ CurseForge sera le plus simple une fois la page validée là-bas. Ce n'est pas e
 | `/pui` | Ouvrir ou fermer les réglages |
 | `/pui 90` | Taille de toute l'interface, de 60 à 150 % |
 | `/pui test` | Aperçu des cadres de groupe et de raid, sans être en groupe |
+| `/pui verif` | Comparer les totaux des compteurs à la somme de leurs sorts |
 
-## Beta
+## Bêta
 
-This is a beta. I have played with it solo, in combat, on both sides. The party and raid frames have only been tried with the preview so far, not in a real dungeon: if you group up, tell me how it went.
+C'est une bêta. J'y ai joué en solo, en combat, dans les deux camps, y compris avec les rôles et la discussion, nouveaux dans la 0.26. Les cadres de groupe, de raid et de soin n'ont pas encore vu de vrai donjon : si tu joues en groupe, dis-moi comment ça s'est passé.
 
-## Something is broken
+## Quelque chose ne marche pas
 
-Open an [issue](../../issues/new/choose), in English or French. Your class, your screen size and a screenshot help a lot.
+Ouvre un [signalement](../../issues/new/choose), en français ou en anglais. Ta classe, la taille de ton écran et une capture aident beaucoup.
 
 ## Licence
 
-Copyright (c) 2026 Vieuxpixels, all rights reserved. Pixel-UI Forever is free: use it, read its code, change your own copy, show it in your videos. Please don't republish it, modified or not, and don't reuse its code or drawings in another addon without asking me first. The full text is in [LICENSE](LICENSE).
+Copyright (c) 2026 Vieuxpixels, tous droits réservés. Pixel-UI Forever est gratuit : utilise-le, lis son code, modifie ta propre copie, montre-le dans tes vidéos. Merci de ne pas le republier, modifié ou non, et de ne pas reprendre son code ou ses dessins dans un autre addon sans me demander d'abord. Le texte complet est dans [LICENSE](LICENSE).
 
-The font is Montserrat, under the SIL Open Font License. Unofficial fan project, not affiliated with Blizzard Entertainment. World of Warcraft and its images belong to Blizzard Entertainment.
+La police est Montserrat, sous licence SIL Open Font. Projet de fan, non officiel, sans lien avec Blizzard Entertainment. World of Warcraft et ses images appartiennent à Blizzard Entertainment.
