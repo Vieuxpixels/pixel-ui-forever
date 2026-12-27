@@ -18,6 +18,8 @@ Made to match [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forev
 
 ![The /pui window, Alliance side](.github/images/alliance-settings.jpg)
 
+![Helpers for the fight, Alliance side](.github/images/alliance-helpers.jpg)
+
 ## Horde
 
 ![Pixel-UI, Horde side](.github/images/horde.jpg)
@@ -28,7 +30,9 @@ Made to match [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forev
 
 ![The /pui window, Horde side](.github/images/horde-settings.jpg)
 
-My game runs in French, so the screenshots do too: the addon is in English on an English client. The party and raid frames are the built-in preview, filled with my own character.
+![Helpers for the fight, Horde side](.github/images/horde-helpers.jpg)
+
+My game runs in French, so the screenshots do too: the addon is in English on an English client. The party and raid frames are the built-in preview, filled with my own character. The pictures marked "Simulated" are drawn over a real screenshot, because I had no capture of that moment yet.
 
 ## What you can do with it
 
@@ -107,6 +111,12 @@ Faite pour aller avec [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-h
 - Choisir un rôle, Dégâts, Tank ou Soins, chacun avec sa disposition : compteurs de dégâts et de soins, recharges, couleurs d'aggro et tableau de menace, groupe de soin compact et touches de soin. « Aucun » par défaut
 - Lire une discussion mieux rangée, avec des onglets pour les murmures, le groupe, la guilde, les canaux, les annonces de groupe et le butin
 - Voir ce que tu as oublié avant un combat et cliquer pour le lancer, suivre tes coups d'arme, repérer les sorts impossibles à couper, surveiller un focus. Les soigneurs voient quand leur mana remonte. Chaque aide a sa case à cocher
+
+![Les aides de combat, côté Alliance](.github/images/alliance-helpers-fr.jpg)
+
+![Les aides de combat, côté Horde](.github/images/horde-helpers-fr.jpg)
+
+Les images marquées « Simulation » sont dessinées sur une vraie capture, faute d'avoir encore photographié ce moment.
 
 Elle s'adapte au 1080p, au 1440p, à la 4K et aux écrans larges. Je joue en 1440p ; les autres tailles ne sont vérifiées qu'en dehors du jeu pour l'instant.
 
