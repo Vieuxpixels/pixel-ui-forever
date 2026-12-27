@@ -74,9 +74,9 @@ Type these in the chat.
 | `/pui test` | Preview the party and raid frames without a group |
 | `/pui check` | Compare the meters' totals with the sum of their spells |
 
-## Beta
+## What I have tested
 
-This is a beta. I have played with it solo, in combat, on both sides. The roles, the chat and the combat helpers have only been played solo. The party, raid, boss and healing frames have not been in a real dungeon yet: if you group up, tell me how it went.
+I have played with it solo, in combat, on both sides. The roles, the chat and the combat helpers have only been played solo. The party, raid, boss and healing frames have not been in a real dungeon yet: if you group up, tell me how it went.
 
 ## Something is broken
 
@@ -140,9 +140,9 @@ CurseForge sera le plus simple une fois la page validée là-bas. Ce n'est pas e
 | `/pui test` | Aperçu des cadres de groupe et de raid, sans être en groupe |
 | `/pui verif` | Comparer les totaux des compteurs à la somme de leurs sorts |
 
-## Bêta
+## Ce que j'ai essayé
 
-C'est une bêta. J'y ai joué en solo, en combat, dans les deux camps. Les rôles, la discussion et les aides de combat n'ont été essayés qu'en solo. Les cadres de groupe, de raid, de boss et de soin n'ont pas encore vu de vrai donjon : si tu joues en groupe, dis-moi comment ça s'est passé.
+J'y ai joué en solo, en combat, dans les deux camps. Les rôles, la discussion et les aides de combat n'ont été essayés qu'en solo. Les cadres de groupe, de raid, de boss et de soin n'ont pas encore vu de vrai donjon : si tu joues en groupe, dis-moi comment ça s'est passé.
 
 ## Quelque chose ne marche pas
 
