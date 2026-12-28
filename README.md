@@ -77,7 +77,7 @@ If you already use another full interface addon, turn it off first: two of them 
 
 Want the matching toolbox too? [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forever) installs the same way. Each one works without the other.
 
-CurseForge will be the easy way once the page is approved there. It isn't yet.
+The addon is also on [CurseForge](https://www.curseforge.com/wow/addons/pixel-ui-forever). It's the easy way: the CurseForge app installs it and keeps it up to date.
 
 ## Chat commands
 
@@ -163,7 +163,7 @@ Si tu utilises déjà un autre addon d'interface complète, désactive-le d'abor
 
 Tu veux aussi la boîte à outils assortie ? [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forever) s'installe de la même façon. Chacun marche sans l'autre.
 
-CurseForge sera le plus simple une fois la page validée là-bas. Ce n'est pas encore le cas.
+L'addon est aussi sur [CurseForge](https://www.curseforge.com/wow/addons/pixel-ui-forever). C'est le plus simple : l'application CurseForge l'installe et le tient à jour.
 
 ## Commandes du chat
 
