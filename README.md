@@ -77,6 +77,8 @@ If you already use another full interface addon, turn it off first: two of them 
 
 Want the matching toolbox too? [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forever) installs the same way. Each one works without the other.
 
+I also make [Pixel-Cards Forever](https://github.com/Vieuxpixels/pixel-cards-forever), an album of 425 Warcraft cards to collect while you play.
+
 The addon is also on [CurseForge](https://www.curseforge.com/wow/addons/pixel-ui-forever). It's the easy way: the CurseForge app installs it and keeps it up to date.
 
 ## Chat commands
@@ -162,6 +164,8 @@ Elle s'adapte au 1080p, au 1440p, à la 4K et aux écrans larges. Je joue en 144
 Si tu utilises déjà un autre addon d'interface complète, désactive-le d'abord : les deux se disputeraient les mêmes barres.
 
 Tu veux aussi la boîte à outils assortie ? [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forever) s'installe de la même façon. Chacun marche sans l'autre.
+
+Je fais aussi [Pixel-Cards Forever](https://github.com/Vieuxpixels/pixel-cards-forever), un album de 425 cartes de Warcraft à collectionner en jouant.
 
 L'addon est aussi sur [CurseForge](https://www.curseforge.com/wow/addons/pixel-ui-forever). C'est le plus simple : l'application CurseForge l'installe et le tient à jour.
 
