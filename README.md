@@ -10,6 +10,11 @@ A complete interface for World of Warcraft: Forever (client 1.60.1), in the colo
 
 Made to match [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forever). Neither needs the other.
 
+## New in 0.27.6
+
+- **Choose the size of the chat text**, from 10 to 28, on the "Chat" page of `/pui`. It changes right away, and "Same as the game" is still the default
+- **The "About" page** now lists my other addons, with their addresses to copy
+
 ## New in 0.27.5
 
 - **A guided setup** the first time you log in: look, size, role, screen, fight and chat, with a small live preview of your screen. Already using Pixel-UI? Nothing changes, and `/pui setup` opens it
@@ -115,6 +120,11 @@ The font is Montserrat, under the SIL Open Font License. Unofficial fan project,
 Une interface complète pour World of Warcraft: Forever (client 1.60.1), aux couleurs de ta faction. Barres d'action, portraits, groupe et raid, barres d'incantation, minicarte, sacs, discussion, barres des ennemis et fenêtres du jeu, en français et en anglais. En jeu, tape `/pui`.
 
 Faite pour aller avec [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forever). Chacun marche sans l'autre. Les images des deux camps sont plus haut ; le groupe et le raid y sont l'aperçu intégré, rempli avec mon propre personnage.
+
+## Nouveau dans la 0.27.6
+
+- **Choisis la taille du texte de la discussion**, de 10 à 28, dans la page « Discussion » de `/pui`. Elle change tout de suite, et « Comme le jeu » reste le réglage de départ
+- **La page « À propos »** rappelle maintenant mes autres addons, avec leurs adresses à copier
 
 ## Nouveau dans la 0.27.5
 
