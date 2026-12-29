@@ -10,6 +10,12 @@ A complete interface for World of Warcraft: Forever (client 1.60.1), in the colo
 
 Made to match [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forever). Neither needs the other.
 
+## New in 0.27.7
+
+- **Action bars, your way**: on the "Each bar" page in `/pui`, keep bars 1 to 3 in one block, or detach them and put each one where you want. Choose the number of buttons, buttons per row and size of each bar. Nothing changes until you choose it
+- **Flight panel**: on a flight path, see the zone and town you fly over, your destination, the time left and a bar that fills until you land. The first time you fly a route, the time is an estimate ("about"). Flight times then adjust as you use them: fly a route from start to end and its real time is remembered for all your characters
+- **Escape** leaves "Move elements"
+
 ## New in 0.27.6
 
 - **Choose the size of the chat text**, from 10 to 28, on the "Chat" page of `/pui`. It changes right away, and "Same as the game" is still the default
@@ -120,6 +126,12 @@ The font is Montserrat, under the SIL Open Font License. Unofficial fan project,
 Une interface complète pour World of Warcraft: Forever (client 1.60.1), aux couleurs de ta faction. Barres d'action, portraits, groupe et raid, barres d'incantation, minicarte, sacs, discussion, barres des ennemis et fenêtres du jeu, en français et en anglais. En jeu, tape `/pui`.
 
 Faite pour aller avec [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forever). Chacun marche sans l'autre. Les images des deux camps sont plus haut ; le groupe et le raid y sont l'aperçu intégré, rempli avec mon propre personnage.
+
+## Nouveau dans la 0.27.7
+
+- **Tes barres d'action comme tu veux** : dans `/pui`, page « Chaque barre », garde les barres 1 à 3 en un seul bloc, ou détache-les pour placer chacune où tu veux. Choisis le nombre de boutons, les boutons par ligne et la taille de chaque barre. Rien ne change tant que tu n'y touches pas
+- **Panneau de vol** : pendant un trajet, la région et la ville survolées, la destination, le temps restant et une barre qui avance jusqu'à l'arrivée. La première fois, le temps est estimé (« environ »). Les temps de trajet s'ajustent ensuite à l'usage : une fois un trajet fait en entier, sa vraie durée est retenue pour tous tes personnages
+- **Échap** quitte « Déplacer les éléments »
 
 ## Nouveau dans la 0.27.6
 
