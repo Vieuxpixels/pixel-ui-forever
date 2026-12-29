@@ -10,6 +10,14 @@ A complete interface for World of Warcraft: Forever (client 1.60.1), in the colo
 
 Made to match [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forever). Neither needs the other.
 
+## New in 0.27.8
+
+- **Away screen**: go AFK and the interface makes way for your character in 3D, in front of your faction's emblem, with the time and how long you have been away. Everything comes back as soon as you move
+- **Combat log in the chat**: a new "Fight" tab shows the game's combat log, and its floating window is hidden while the tab is on
+- **Zone names**, on foot or on a mount: the name of the zone or place you enter now shows in the same style as on a flight path
+- **Breath bar** under water, in the same look. Fatigue and feign death bars too
+- Each one can be turned off in `/pui`: the tab on the "Chat" page, the rest on the "Map, windows" page
+
 ## New in 0.27.7
 
 - **Action bars, your way**: on the "Each bar" page in `/pui`, keep bars 1 to 3 in one block, or detach them and put each one where you want. Choose the number of buttons, buttons per row and size of each bar. Nothing changes until you choose it
@@ -126,6 +134,14 @@ The font is Montserrat, under the SIL Open Font License. Unofficial fan project,
 Une interface complète pour World of Warcraft: Forever (client 1.60.1), aux couleurs de ta faction. Barres d'action, portraits, groupe et raid, barres d'incantation, minicarte, sacs, discussion, barres des ennemis et fenêtres du jeu, en français et en anglais. En jeu, tape `/pui`.
 
 Faite pour aller avec [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forever). Chacun marche sans l'autre. Les images des deux camps sont plus haut ; le groupe et le raid y sont l'aperçu intégré, rempli avec mon propre personnage.
+
+## Nouveau dans la 0.27.8
+
+- **Écran d'absence** : quand tu passes ABS, l'interface laisse la place à ton personnage en 3D devant l'emblème de ta faction, avec l'heure et la durée de ton absence. Tout revient dès que tu bouges
+- **Journal de combat dans la discussion** : un nouvel onglet « Combat » affiche le journal du jeu, et sa fenêtre flottante est cachée tant que l'onglet est coché
+- **Nom des régions**, à pied ou sur une monture : la région ou le lieu où tu entres s'affiche dans le même style que pendant un vol
+- **Barre de respiration** sous l'eau, dans le même style. Les barres de fatigue et de mort simulée aussi
+- Tout se coupe dans `/pui` : l'onglet dans la page « Discussion », le reste dans « Carte, fenêtres »
 
 ## Nouveau dans la 0.27.7
 
