@@ -10,6 +10,16 @@ A complete interface for World of Warcraft: Forever (client 1.60.1), in the colo
 
 Made to match [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forever). Neither needs the other.
 
+## New in 0.27.9
+
+This version is all about "Move elements".
+
+- **"Detach" now really detaches**: the piece stays where you put it, even right next to another one. Before, a cast bar went back to following its neighbor as soon as you dropped it close by. "Attach" makes it snap again
+- **Undo**: a new button takes back your last moves, sizes and detachments one by one, and "Reset all" too, until your next `/reload`
+- **Arrows** to nudge a piece by one pixel
+- **The tools stay out of the way**: they settle in a free spot next to the piece you picked, instead of covering its neighbors
+- **Less clutter**: small pieces only show their name when you hover or pick them
+
 ## New in 0.27.8
 
 - **Away screen**: go AFK and the interface makes way for your character in 3D, in front of your faction's emblem, with the time and how long you have been away. Everything comes back as soon as you move
@@ -134,6 +144,16 @@ The font is Montserrat, under the SIL Open Font License. Unofficial fan project,
 Une interface complète pour World of Warcraft: Forever (client 1.60.1), aux couleurs de ta faction. Barres d'action, portraits, groupe et raid, barres d'incantation, minicarte, sacs, discussion, barres des ennemis et fenêtres du jeu, en français et en anglais. En jeu, tape `/pui`.
 
 Faite pour aller avec [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forever). Chacun marche sans l'autre. Les images des deux camps sont plus haut ; le groupe et le raid y sont l'aperçu intégré, rempli avec mon propre personnage.
+
+## Nouveau dans la 0.27.9
+
+Cette version améliore « Déplacer les éléments ».
+
+- **« Détacher » détache vraiment** : l'élément reste où tu le poses, même tout près d'un autre. Avant, une barre d'incantation se remettait à suivre sa voisine dès que tu la posais à côté. « Rattacher » lui rend l'aimant
+- **Annuler** : un nouveau bouton revient en arrière geste par geste sur les déplacements, les tailles et les éléments détachés, et aussi sur « Tout replacer », jusqu'au prochain `/reload`
+- **Des flèches** pour décaler un élément d'un pixel
+- **Des outils qui ne gênent plus** : ils se placent dans un endroit libre près de l'élément choisi, au lieu de cacher ses voisins
+- **Un écran plus clair** : les petits éléments n'affichent leur nom qu'au survol ou une fois choisis
 
 ## Nouveau dans la 0.27.8
 
