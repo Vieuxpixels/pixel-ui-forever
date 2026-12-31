@@ -10,6 +10,16 @@ A complete interface for World of Warcraft: Forever (client 1.60.1), in the colo
 
 Made to match [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forever). Neither needs the other.
 
+## New in 0.28.0
+
+- **Cursor halo** — Type `/pui` and open **Convenience** to turn on a soft glow in your faction’s colours. Choose its size, show it only in combat or keep it on all the time, and toggle the click ripple separately.
+- **Minimap** — Hover to see the place name and coordinates. Click **+** to draft a message for your group, then press Enter when you’re ready.
+- **Chat** — Click **My position** to insert your location into the message you’re writing, including a whisper. Coordinates depend on the map data available in your zone.
+- **Move elements** — Shift-click several bars to align their left edges or centres. The last bar you select is the reference. Choose at least three bars to make the vertical gaps equal. One undo restores the whole selection.
+- **Key bindings** — Under **Bars**, choose **Assign keys on hover**. Hover over an action button and press a key. If it’s taken, you’ll see the current action. Press the key again to replace it or press Esc to leave.
+- **Talents** — When the game provides the number of unspent points, it appears on the Talents button in place of the large reminder. Hover for details.
+- **Damage meter** — The meter fits one to six rows and adjusts its height after combat. You can turn off automatic sizing and the talent badge under **Convenience**.
+
 ## New in 0.27.9
 
 This version is all about "Move elements".
@@ -144,6 +154,16 @@ The font is Montserrat, under the SIL Open Font License. Unofficial fan project,
 Une interface complète pour World of Warcraft: Forever (client 1.60.1), aux couleurs de ta faction. Barres d'action, portraits, groupe et raid, barres d'incantation, minicarte, sacs, discussion, barres des ennemis et fenêtres du jeu, en français et en anglais. En jeu, tape `/pui`.
 
 Faite pour aller avec [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forever). Chacun marche sans l'autre. Les images des deux camps sont plus haut ; le groupe et le raid y sont l'aperçu intégré, rempli avec mon propre personnage.
+
+## Nouveau dans la 0.28.0
+
+- **Halo du curseur** — Ouvre `/pui` puis **Confort** pour activer une lueur diffuse aux couleurs de ta faction. Règle son diamètre, affiche-la en permanence ou seulement en combat et choisis si un cercle apparaît au clic.
+- **Minicarte** — Survole-la pour lire le nom du lieu et tes coordonnées. Clique sur le **+** pour préparer un message au groupe. Tu l’envoies avec Entrée.
+- **Discussion** — Clique sur **Ma position** pour ajouter ta position au message en cours, même en murmure. Les coordonnées sont disponibles là où le jeu les fournit.
+- **Déplacer les éléments** — Sélectionne plusieurs barres avec **Maj + clic** pour les aligner à gauche ou les centrer sur la dernière sélectionnée. À partir de trois barres, tu peux égaliser les espaces verticaux. **Annuler** rétablit toutes leurs positions en un clic.
+- **Raccourcis** — Dans **Barres**, clique sur **Attribuer les raccourcis au survol**. Survole un bouton et presse une touche. Si elle est prise, tu vois l’action associée. Répète la touche pour la remplacer ou appuie sur Échap pour quitter.
+- **Talents** — Quand le jeu fournit le nombre de points à dépenser, ce chiffre remplace la grande bulle sur le bouton Talents. Survole le bouton pour voir le détail.
+- **Compteur de dégâts** — Sa hauteur s’adapte hors combat aux joueurs du classement, d’une à six lignes. Dans **Confort**, tu peux désactiver la hauteur automatique et le chiffre sur le bouton Talents.
 
 ## Nouveau dans la 0.27.9
 
