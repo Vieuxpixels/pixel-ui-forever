@@ -10,6 +10,16 @@ A complete interface for World of Warcraft: Forever (client 1.60.1), in the colo
 
 Made to match [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forever). Neither needs the other.
 
+## New in 0.28.5
+
+- **Class spirits** — The crest between the player and target portraits now shows your class in your faction’s colors. All nine classes have Horde and Alliance designs.
+- **Druids** — Shift into Bear, Cat, Travel, Aquatic, Moonkin, Tree of Life or Flight Form and the emblem changes with you, even in combat. Returning to humanoid form restores the Nature emblem.
+- **Classic crest** — Class spirits are on by default. Uncheck **Class spirit** in `/pui` → General to bring back the original crest.
+
+![Class spirits and druid forms — Horde](.github/images/esprits-horde.png)
+
+![Class spirits and druid forms — Alliance](.github/images/esprits-alliance.png)
+
 ## New in 0.28.4
 
 - **Action bars** — To reduce blocked actions in combat, Pixel-UI waits until combat ends to refresh key labels, macro names and button borders after an action changes. Pixel-UI’s slot backgrounds still follow drag and drop.
@@ -179,6 +189,16 @@ The font is Montserrat, under the SIL Open Font License. Unofficial fan project,
 Une interface complète pour World of Warcraft: Forever (client 1.60.1), aux couleurs de ta faction. Barres d'action, portraits, groupe et raid, barres d'incantation, minicarte, sacs, discussion, barres des ennemis et fenêtres du jeu, en français et en anglais. En jeu, tape `/pui`.
 
 Faite pour aller avec [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forever). Chacun marche sans l'autre. Les images des deux camps sont plus haut ; le groupe et le raid y sont l'aperçu intégré, rempli avec mon propre personnage.
+
+## Nouveautés de la 0.28.5
+
+- **Esprits de classe** — Le blason entre ton portrait et celui de ta cible affiche désormais ta classe aux couleurs de ta faction. Chacune des neuf classes a une version Horde et une version Alliance.
+- **Druide** — L’emblème change dès que tu passes en forme d’ours, de félin, de voyage, aquatique, de sélénien, d’arbre de vie ou de vol, même en combat. En reprenant ta forme humanoïde, tu retrouves l’emblème Nature.
+- **Blason classique** — Les esprits sont activés par défaut. Décoche **Esprit de classe** dans `/pui` → Général pour retrouver le blason d’origine.
+
+![Esprits de classe et formes du druide — Horde](.github/images/esprits-horde.png)
+
+![Esprits de classe et formes du druide — Alliance](.github/images/esprits-alliance.png)
 
 ## Nouveautés de la 0.28.4
 
