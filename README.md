@@ -10,6 +10,13 @@ A complete interface for World of Warcraft: Forever (client 1.60.1), in the colo
 
 Made to match [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forever). Neither needs the other.
 
+## New in 0.28.3
+
+- **Search in /pui** — Type “target” and click a result to open the page and highlight the setting. Press Enter to open the first match.
+- **Target of target** — Under Unit frames, show it whenever it exists, hide it in combat or keep it hidden.
+- **Your buffs** — Under Unit frames, choose the top right, above your portrait or both. Larger icons above your portrait fill up to four rows of eight. Your pet moves to the left and your cast bar to the right. Reload the UI after changing this setting.
+- **My effects on target** — Enable this under Role to see your spells once above the target frame. Your personal row replaces the row of debuffs from all players. The target’s buffs stay visible.
+
 ## New in 0.28.2
 
 - **Move frames together** — Open `/pui`, choose **Move elements**, then Shift-click several frames. Drag the selection to move them together and keep their spacing.
@@ -167,6 +174,13 @@ The font is Montserrat, under the SIL Open Font License. Unofficial fan project,
 Une interface complète pour World of Warcraft: Forever (client 1.60.1), aux couleurs de ta faction. Barres d'action, portraits, groupe et raid, barres d'incantation, minicarte, sacs, discussion, barres des ennemis et fenêtres du jeu, en français et en anglais. En jeu, tape `/pui`.
 
 Faite pour aller avec [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forever). Chacun marche sans l'autre. Les images des deux camps sont plus haut ; le groupe et le raid y sont l'aperçu intégré, rempli avec mon propre personnage.
+
+## Nouveautés de la 0.28.3
+
+- **Recherche dans /pui** — Tape « cible » et clique sur un résultat pour ouvrir la page et voir le réglage en surbrillance. Entrée ouvre le premier résultat.
+- **Cible de la cible** — Dans Portraits, choisis de l’afficher quand elle existe, de la masquer en combat ou de la masquer en permanence.
+- **Tes améliorations** — Dans Portraits, choisis le coin supérieur droit, le dessus de ton portrait ou les deux. Au-dessus du portrait, les icônes agrandies se rangent sur quatre lignes de huit au maximum. Le familier passe à gauche et ta barre d’incantation à droite. Recharge l’interface après ce changement.
+- **Mes effets sur la cible** — Active cette option dans Rôle pour afficher tes sorts une seule fois au-dessus du portrait ennemi. Ta rangée personnelle remplace celle des affaiblissements de tous les joueurs. Les améliorations de la cible restent visibles.
 
 ## Nouveautés de la 0.28.2
 
