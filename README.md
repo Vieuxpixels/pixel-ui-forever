@@ -10,6 +10,11 @@ A complete interface for World of Warcraft: Forever (client 1.60.1), in the colo
 
 Made to match [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forever). Neither needs the other.
 
+## New in 0.28.4
+
+- **Action bars** — To reduce blocked actions in combat, Pixel-UI waits until combat ends to refresh key labels, macro names and button borders after an action changes. Pixel-UI’s slot backgrounds still follow drag and drop.
+- **Player buffs** — Open `/pui` → Unit frames to preview 8, 16 or 32 sample icons and resize them live. Move mode shows the rows above your portrait. Default size restores 100%.
+
 ## New in 0.28.3
 
 - **Search in /pui** — Type “target” and click a result to open the page and highlight the setting. Press Enter to open the first match.
@@ -175,6 +180,11 @@ Une interface complète pour World of Warcraft: Forever (client 1.60.1), aux cou
 
 Faite pour aller avec [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forever). Chacun marche sans l'autre. Les images des deux camps sont plus haut ; le groupe et le raid y sont l'aperçu intégré, rempli avec mon propre personnage.
 
+## Nouveautés de la 0.28.4
+
+- **Barres d’action** — Pour limiter les erreurs d’action protégée en combat, Pixel-UI attend la fin du combat pour actualiser les raccourcis, les noms de macros et les contours après un changement de sort. Les cases de Pixel-UI suivent toujours le glisser-déposer.
+- **Buffs du joueur** — Dans `/pui` → Portraits, choisis 8, 16 ou 32 icônes de démonstration et ajuste leur taille en direct. Le mode déplacement montre les rangées au-dessus du portrait. Taille initiale rétablit 100 %.
+
 ## Nouveautés de la 0.28.3
 
 - **Recherche dans /pui** — Tape « cible » et clique sur un résultat pour ouvrir la page et voir le réglage en surbrillance. Entrée ouvre le premier résultat.
@@ -313,5 +323,3 @@ Ouvre un [signalement](../../issues/new/choose), en français ou en anglais. Ta 
 Copyright (c) 2026 Vieuxpixels, tous droits réservés. Pixel-UI Forever est gratuit : utilise-le, lis son code, modifie ta propre copie, montre-le dans tes vidéos. Merci de ne pas le republier, modifié ou non, et de ne pas reprendre son code ou ses dessins dans un autre addon sans me demander d'abord. Le texte complet est dans [LICENSE](LICENSE).
 
 La police est Montserrat, sous licence SIL Open Font. Projet de fan, non officiel, sans lien avec Blizzard Entertainment. World of Warcraft et ses images appartiennent à Blizzard Entertainment.
-
-*Avec l’aide d’une IA / Made with AI assistance.*
