@@ -10,6 +10,19 @@ A complete interface for World of Warcraft: Forever (client 1.60.1), in the colo
 
 Made to match [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forever). Neither needs the other.
 
+## New in 0.28.2
+
+- **Move frames together** — Open `/pui`, choose **Move elements**, then Shift-click several frames. Drag the selection to move them together and keep their spacing.
+- **Spacing guides** — Overlapping areas turn red as you drag. Labels show the distance to nearby frames in pixels.
+- **Favorite layouts** — Save several layouts per character under **Profiles**. Use the thumbnail to pick a layout, then rename, update or delete it. **Undo last layout** restores the previous layout for the same role and profile, even after a reload.
+- **Combat preview** — Open **General** outside combat to check the positions of a sample target, boss, cast bars and alert. The preview closes when combat starts.
+- **Minimap** — When placed automatically in the bottom right, the minimap moves up to clear action bars and bags.
+- **Reliability** — If one function fails while handling an event, the remaining functions for that event still run.
+
+## New in 0.28.1
+
+- **Action bars** — No more protected-action errors when the pet bar, stance bar or other action bars show or hide (target changes, pets, forms, vehicles, leaving combat). The game's Edit Mode can place its bars again without being blocked.
+
 ## New in 0.28.0
 
 - **Cursor halo** — Type `/pui` and open **Convenience** to turn on a soft glow in your faction’s colours. Choose its size, show it only in combat or keep it on all the time, and toggle the click ripple separately.
@@ -155,6 +168,19 @@ Une interface complète pour World of Warcraft: Forever (client 1.60.1), aux cou
 
 Faite pour aller avec [Pixel-Hub Forever](https://github.com/Vieuxpixels/pixel-hub-forever). Chacun marche sans l'autre. Les images des deux camps sont plus haut ; le groupe et le raid y sont l'aperçu intégré, rempli avec mon propre personnage.
 
+## Nouveautés de la 0.28.2
+
+- **Déplacement en groupe** — Dans `/pui`, choisis **Déplacer les éléments**. Fais Maj + clic sur plusieurs cadres, puis glisse la sélection pour conserver leurs écarts.
+- **Repères** — Pendant le déplacement, les zones qui se chevauchent apparaissent en rouge. Les distances aux cadres voisins s’affichent en pixels.
+- **Dispositions favorites** — Dans **Profils**, enregistre plusieurs dispositions par personnage. Une miniature t’aide à choisir. Tu peux renommer, mettre à jour ou supprimer un favori. **Annuler l’application** restaure la disposition précédente du même rôle et du même profil, même après rechargement.
+- **Aperçu de combat** — Dans **Général**, vérifie hors combat la place de la cible, du boss, des incantations et d’une alerte fictive. L’aperçu se ferme à l’entrée en combat.
+- **Minicarte** — En bas à droite, la minicarte en placement automatique remonte pour éviter les barres et les sacs.
+- **Fiabilité** — Si une fonction échoue pendant un événement, les autres fonctions qui suivent cet événement continuent de s’exécuter.
+
+## Nouveau dans la 0.28.1
+
+- **Barres d’action** — Plus d’erreur d’action protégée quand la barre du familier, des postures ou les autres barres se montrent ou se cachent (changement de cible, familier, formes, véhicule, sortie de combat). Le mode Édition du jeu replace ses barres sans être bloqué.
+
 ## Nouveau dans la 0.28.0
 
 - **Halo du curseur** — Ouvre `/pui` puis **Confort** pour activer une lueur diffuse aux couleurs de ta faction. Règle son diamètre, affiche-la en permanence ou seulement en combat et choisis si un cercle apparaît au clic.
@@ -273,3 +299,5 @@ Ouvre un [signalement](../../issues/new/choose), en français ou en anglais. Ta 
 Copyright (c) 2026 Vieuxpixels, tous droits réservés. Pixel-UI Forever est gratuit : utilise-le, lis son code, modifie ta propre copie, montre-le dans tes vidéos. Merci de ne pas le republier, modifié ou non, et de ne pas reprendre son code ou ses dessins dans un autre addon sans me demander d'abord. Le texte complet est dans [LICENSE](LICENSE).
 
 La police est Montserrat, sous licence SIL Open Font. Projet de fan, non officiel, sans lien avec Blizzard Entertainment. World of Warcraft et ses images appartiennent à Blizzard Entertainment.
+
+*Avec l’aide d’une IA / Made with AI assistance.*
